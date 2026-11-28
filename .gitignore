@@ -1,0 +1,13 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+
+# Local env & editor files
+.env
+.env.local
+*.local
+.DS_Store
+
+# Unused pre-existing template folder
+page/
