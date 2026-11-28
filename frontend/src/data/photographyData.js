@@ -172,6 +172,8 @@ export const GALLERY_ITEMS = [
     sessionType: 'Paket Graduation Eksklusif',
     editedCount: 20,
     tone: 'blue',
+    image: '/assets/img/Joyful Graduation Trio at School.png',
+    imageSrc: '/assets/img/Joyful Graduation Trio at School.png',
     caption: 'Komposisi natural dengan pencahayaan lembut di halaman sekolah bersama sahabat.',
   },
   {
@@ -182,6 +184,8 @@ export const GALLERY_ITEMS = [
     sessionType: 'Paket Graduation Keluarga',
     editedCount: 35,
     tone: 'amber',
+    image: '/assets/img/Joyful Graduation Family in Bloom.png',
+    imageSrc: '/assets/img/Joyful Graduation Family in Bloom.png',
     caption: 'Sesi santai bersama keluarga besar untuk mengabadikan kebanggaan hari kelulusan.',
   },
   {
@@ -192,6 +196,8 @@ export const GALLERY_ITEMS = [
     sessionType: 'Paket Solo & Duo Express',
     editedCount: 15,
     tone: 'slate',
+    image: "/assets/img/Chibi Graduate's Joyful Celebration.png",
+    imageSrc: "/assets/img/Chibi Graduate's Joyful Celebration.png",
     caption: 'Fokus detail ekspresi dan tone warna bersih khas tim SeProjecta.',
   },
   {
@@ -202,6 +208,8 @@ export const GALLERY_ITEMS = [
     sessionType: 'Paket Rombongan Kelas',
     editedCount: 50,
     tone: 'emerald',
+    image: '/assets/img/Joyful Graduation at the School Gate.png',
+    imageSrc: '/assets/img/Joyful Graduation at the School Gate.png',
     caption: 'Arahan pose kompak untuk lingkaran sahabat agar semua tampil maksimal.',
   },
 ];
