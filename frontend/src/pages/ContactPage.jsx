@@ -249,11 +249,9 @@ export default function ContactPage() {
           {TEAM_MEMBERS.map((member) => (
             <Card key={member.id} className="p-5 flex items-center justify-between gap-4">
               <div className="flex items-center gap-4">
-                <img
-                  src={member.photo}
-                  alt={member.name}
-                  className="w-14 h-14 rounded-full object-cover border border-slate-200 bg-slate-100 shrink-0"
-                />
+                <div className="w-14 h-14 rounded-full bg-[#EBF3FE] text-[#023E8A] border border-[#023E8A]/15 flex items-center justify-center font-sans font-extrabold text-lg select-none shrink-0">
+                  {member.initials}
+                </div>
                 <div>
                   <h4 className="text-base font-bold text-slate-900">{member.name}</h4>
                   <Badge variant="primary" className="mt-1">
