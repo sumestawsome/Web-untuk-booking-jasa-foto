@@ -3,8 +3,7 @@ export const MAX_DAILY_SLOTS = 5;
 export const BRAND_INFO = {
   name: 'Projecta.',
   legalName: 'SeProjecta',
-  logoSrc: '/assets/img/sept.png',
-  heroImageSrc: '/assets/img/header-bg.jpg',
+  heroCharacterSrc: '/assets/img/Chibi Graduation Friends Photo Shoot.png',
   instagramUrl: 'https://www.instagram.com/septa_iwb?igsh=b2Fyam00Mzh0bmth',
   whatsappUrl: 'https://wa.me/6285737113905',
   whatsappDisplay: '+62 857-3711-3905',

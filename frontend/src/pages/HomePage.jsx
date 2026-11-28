@@ -87,46 +87,49 @@ export default function HomePage() {
   return (
     <PageContainer className="space-y-12 py-6 sm:py-8">
       {/* Hero Section */}
-      <section className="rounded-2xl border border-slate-200 bg-[#023E8A] p-7 sm:p-10 md:p-12 text-white shadow-none">
-        <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
-          <div className="lg:col-span-7 space-y-4">
-            <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-blue-100">
-              what&apos;s up everyone • {BRAND_INFO.name}
-            </p>
-            <h1 className="text-3xl font-extrabold leading-tight md:text-4xl tracking-tight">
-              Sedikit Bicara, Banyak Bekerja.
-            </h1>
-            <p className="text-sm sm:text-base text-blue-100 max-w-2xl leading-relaxed">
-              Yuk, abadikan momen graduasimu dengan keren! Cek jadwal kosong secara real-time, pilih paket foto,
-              dan isi formulir booking kurang dari 2 menit.
-            </p>
-            <div className="flex flex-wrap gap-3 pt-2">
-              <Link to="/booking">
-                <Button className="bg-white text-[#023E8A] hover:bg-blue-50">
-                  Isi Formulir Booking
-                </Button>
-              </Link>
-              <Link to="/jadwal">
-                <Button className="border border-white/40 bg-transparent text-white hover:bg-white/10">
-                  Cek Jadwal Kami
-                </Button>
-              </Link>
-            </div>
+      <section className="relative rounded-2xl border border-slate-200 bg-[#023E8A] text-white shadow-none overflow-hidden lg:overflow-visible lg:mt-10 lg:min-h-[320px] xl:min-h-[360px] flex flex-col lg:flex-row lg:items-center">
+        {/* Konten Teks & CTA */}
+        <div className="relative z-20 p-6 sm:p-10 lg:py-10 lg:pl-10 lg:pr-4 xl:py-12 xl:pl-12 xl:pr-6 lg:w-[52%] xl:w-[53%] space-y-4">
+          <p className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-blue-100">
+            what&apos;s up everyone • {BRAND_INFO.name}
+          </p>
+          <h1 className="text-3xl font-extrabold leading-tight md:text-4xl tracking-tight">
+            Sedikit Bicara, Banyak Bekerja.
+          </h1>
+          <p className="text-sm sm:text-base text-blue-100 max-w-xl leading-relaxed">
+            Yuk, abadikan momen graduasimu dengan keren! Cek jadwal kosong secara real-time, pilih paket foto,
+            dan isi formulir booking kurang dari 2 menit.
+          </p>
+          <div className="flex flex-wrap gap-3 pt-2">
+            <Link to="/booking">
+              <Button className="bg-white text-[#023E8A] hover:bg-blue-50">
+                Isi Formulir Booking
+              </Button>
+            </Link>
+            <Link to="/jadwal">
+              <Button className="border border-white/40 bg-transparent text-white hover:bg-white/10">
+                Cek Jadwal Kami
+              </Button>
+            </Link>
           </div>
+        </div>
 
-          <div className="lg:col-span-5">
-            <div className="rounded-xl border border-white/20 bg-white/10 p-4 space-y-3">
-              <img
-                src={BRAND_INFO.heroImageSrc}
-                alt="Sesi foto graduation Projecta"
-                className="w-full h-44 object-cover rounded-lg border border-white/15"
-              />
-              <div className="flex items-center justify-between gap-2 text-xs sm:text-sm">
-                <span className="text-blue-100">Mulai dari</span>
-                <span className="font-extrabold text-white tabular-nums">IDR 200.000 / sesi</span>
-              </div>
-            </div>
-          </div>
+        {/* Ilustrasi Karakter Mobile & Tablet (< lg): Utuh di bagian bawah, rata tengah */}
+        <div className="lg:hidden px-4 pt-2 flex justify-center items-end">
+          <img
+            src={BRAND_INFO.heroCharacterSrc}
+            alt="Ilustrasi fotografer dan wisudawan Projecta"
+            className="w-full max-w-[360px] sm:max-w-[440px] h-auto object-contain translate-y-[3%] select-none pointer-events-none"
+          />
+        </div>
+
+        {/* Ilustrasi Karakter Desktop (lg+): Pop-out di atas & kanan, terpotong rapi di garis bawah kartu */}
+        <div className="hidden lg:flex lg:pointer-events-none lg:absolute lg:bottom-0 lg:-top-20 lg:left-[47%] lg:-right-6 xl:left-[48%] xl:-right-7 lg:items-end lg:justify-end lg:overflow-hidden">
+          <img
+            src={BRAND_INFO.heroCharacterSrc}
+            alt="Ilustrasi fotografer dan wisudawan Projecta"
+            className="w-[490px] xl:w-[565px] max-w-none h-auto object-contain translate-y-[3%] select-none"
+          />
         </div>
       </section>
 

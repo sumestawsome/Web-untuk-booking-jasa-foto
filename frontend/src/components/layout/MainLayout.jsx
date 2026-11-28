@@ -11,7 +11,7 @@ export default function MainLayout() {
   const [historyOpen, setHistoryOpen] = useState(false);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F4F6F9]">
+    <div className="min-h-screen flex flex-col bg-[#F4F6F9] overflow-x-clip">
       <Navbar onOpenHistory={() => setHistoryOpen(true)} />
       <main className="min-h-[calc(100vh-140px)] flex-1">
         <Outlet />

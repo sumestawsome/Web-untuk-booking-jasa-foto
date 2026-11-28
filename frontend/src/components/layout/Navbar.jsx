@@ -2,9 +2,9 @@ import { useState } from 'react';
 import { CalendarDays, ClipboardList, Menu, X } from 'lucide-react';
 import { Link, NavLink } from 'react-router-dom';
 import Badge from '@/components/ui/Badge';
+import BrandLogo from '@/components/ui/BrandLogo';
 import Button from '@/components/ui/Button';
 import { useBooking } from '@/context/useBooking';
-import { BRAND_INFO } from '@/data/photographyData';
 import { cn } from '@/lib/cn';
 
 const NAV_ITEMS = [
@@ -24,22 +24,8 @@ export default function Navbar({ onOpenHistory }) {
   return (
     <header className="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-        <Link to="/" className="flex items-center gap-2.5 shrink-0">
-          <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#023E8A] p-1.5 overflow-hidden">
-            <img
-              src={BRAND_INFO.logoSrc}
-              alt="Logo Projecta"
-              className="w-full h-full object-contain"
-            />
-          </span>
-          <div className="leading-tight">
-            <span className="block text-base sm:text-lg font-extrabold tracking-tight text-slate-900">
-              {BRAND_INFO.name}
-            </span>
-            <span className="hidden sm:block text-[11px] font-medium text-slate-500">
-              Jasa Foto Graduation
-            </span>
-          </div>
+        <Link to="/" className="shrink-0">
+          <BrandLogo />
         </Link>
 
         <nav className="hidden md:flex items-center gap-1">
